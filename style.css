@@ -1,0 +1,25 @@
+body {
+    background-color: #f8f9fa;
+}
+
+h2 {
+    font-family: 'Georgia', serif;
+    color: #343a40;
+}
+
+h2 {
+  font-family: 'Georgia', serif;
+}
+
+
+.custom-font {
+  font-family: 'Georgia', serif;
+}
+
+.custom-navbar {
+  background-color: #594539; /* ejemplo: índigo oscuro */
+}
+
+.navbar-nosotros {
+  background-color: #8C6E54;
+}

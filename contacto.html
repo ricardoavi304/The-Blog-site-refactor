@@ -7,7 +7,7 @@
     <!-- CDN Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <!-- Enlace al archivo CSS -->
-    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link href="./style.css" rel="stylesheet" type="text/css"/>
     <!-- Enlace al archivo JavaScript -->
     <script src="./script.js" defer></script>
 </head>
@@ -15,7 +15,7 @@
 <body class="d-flex flex-column min-vh-100">
 
     <!-- Navbar debe ir dentro del body -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-nosotros ">
     <div class="container-fluid">
         <a class="navbar-brand" href="index.html">Start</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
@@ -24,7 +24,7 @@
         <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
             <li class="nav-item">
-            <a class="nav-link" href="nosotros.html">Who we are</a>
+            <a class="nav-link text-center mb-4" style="font-family: 'Georgia', serif;" href="nosotros.html">Who we are</a>
             </li>
             <li class="nav-item">
             <a class="nav-link active" href="contacto.html">Contact</a>
@@ -37,17 +37,46 @@
     <!-- Contenido principal -->
     <main class="flex-grow-1">
 
-    <h1 class="text-left">Contact us!</h1>
+    
 
+     <main class="container my-5 flex-grow-1">
+    <h2 class="text-center mb-4">Contact Us</h2>
 
+    <!-- 🔔 Alert (hidden by default) -->
+    <div id="alertMessage" class="alert alert-success alert-dismissible fade d-none" role="alert">
+      Message sent!
+      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+
+    <!-- 📬 Contact Form -->
+    <form id="contactForm">
+      <div class="mb-3">
+        <label for="emailInput" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="emailInput" required />
+      </div>
+      <div class="mb-3">
+        <label for="messageInput" class="form-label">Your Message</label>
+        <textarea class="form-control" id="messageInput" rows="5" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+
+    <!-- 📰 Advertisement & News Section -->
+    <section class="mt-5">
+      <h4>News & Ads</h4>
+      <div class="bg-light p-3 border rounded">
+        <p>Stay tuned for the latest updates from Westeros. Sponsored by RavenPost™.</p>
+      </div>
+    </section>
+  </main>
 
     <!-- Aquí va tu contenido -->
     </main>
 
     <!-- Footer al final -->
-    <footer class="bg-dark text-white text-center py-4">
+    <footer class="navbar-nosotros text-white text-center py-4">
     <div class="container">
-        <p class="mb-0">© 2025 Ricardo Avilés Sánchez.</p>
+        <p class="mb-0">Autores: Joana Barbosa, Karen Nava, Deyanira Ruiz, Veaney Vargas, Brad Robles, Ricardo de Jesús, Ricardo Avilés y Omar Albis.</p>
         <p class="mb-0">Email: westerosthrone@fakemail.com.</p>
     </div>
     </footer>
